@@ -17,6 +17,10 @@ Collect all Jira references from the arguments. Additional Jira IDs/URLs found i
 
 If no GitHub PR URL is found among the arguments, ask the user for it before proceeding.
 
+## PR source references
+
+All source-code references related to a PR must open that PR page: use its Files changed/diff anchors or review-thread permalinks, never standalone GitHub blob/tree/raw pages or local source-file links. Apply this to summaries, reports, findings, and draft replies. For supporting code absent from the diff, link the PR page and name the path or symbol in prose; do not invent a diff anchor.
+
 ## Phase 1: Gather PR Data
 
 From the PR URL, extract `{owner}`, `{repo}`, and `{pr_number}`. These are used to construct per-finding source links that open the PR diff with the relevant lines selected.
