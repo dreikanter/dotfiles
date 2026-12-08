@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+
+cd "$HOME/Dropbox/thinking"
+exec env -u CODEX_SQLITE_HOME CODEX_HOME="$HOME/.codex-thinking" \
+  codex --no-daemon "$@"
